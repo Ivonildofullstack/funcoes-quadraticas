@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frações - Conteúdo Educacional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header-title">
+                <span class="math-symbol">½</span>
+                Frações no Ensino Médio
+                <span class="math-symbol">¾</span>
+            </h1>
+            <p class="header-subtitle">Explorando conceitos fundamentais e aplicações práticas</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="intro-section">
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <h2>O que são Frações?</h2>
+                        <p>
+                            As frações são representações numéricas que expressam partes de um todo ou uma divisão entre dois números inteiros. 
+                            No ensino médio, as frações ganham maior complexidade e aplicação em diversos contextos matemáticos, desde álgebra 
+                            até cálculo diferencial e integral.
+                        </p>
+                        <p>
+                            Uma fração é composta por dois elementos principais: o <strong>numerador</strong> (parte superior) que indica quantas 
+                            partes estamos considerando, and o <strong>denominador</strong> (parte inferior) que indica em quantas partes o todo 
+                            foi dividido. Esta representação é fundamental para compreender conceitos avançados como limites, derivadas e integrais.
+                        </p>
+                    </div>
+                    <div class="intro-image">
+                        <div class="fraction-visual">
+                            <div class="fraction-display">
+                                <span class="numerator">3</span>
+                                <div class="fraction-line"></div>
+                                <span class="denominator">4</span>
+                            </div>
+                            <p class="fraction-explanation">Três quartos de um todo</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="topics-section">
+                <h2>Tópicos Principais</h2>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <h3>Tipos de Frações</h3>
+                        <ol class="topic-list">
+                            <li>Frações próprias (numerador &lt; denominador)</li>
+                            <li>Frações impróprias (numerador ≥ denominador)</li>
+                            <li>Números mistos</li>
+                            <li>Frações equivalentes</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <h3>Operações Fundamentais</h3>
+                        <ul class="topic-list">
+                            <li>Adição e subtração de frações</li>
+                            <li>Multiplicação de frações</li>
+                            <li>Divisão de frações</li>
+                            <li>Simplificação e redução</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <h3>Aplicações Avançadas</h3>
+                        <ul class="topic-list">
+                            <li>Frações algébricas</li>
+                            <li>Equações fracionárias</li>
+                            <li>Funções racionais</li>
+                            <li>Frações decimais e percentuais</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="examples-section">
+                <h2>Exemplos Práticos</h2>
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <h4>Exemplo 1: Soma de Frações</h4>
+                        <div class="math-expression">
+                            <span>²⁄₃ + ¹⁄₄ = ⁸⁄₁₂ + ³⁄₁₂ = ¹¹⁄₁₂</span>
+                        </div>
+                        <p>Para somar frações com denominadores diferentes, encontramos o MMC e convertemos para frações equivalentes.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <h4>Exemplo 2: Multiplicação</h4>
+                        <div class="math-expression">
+                            <span>³⁄₅ × ²⁄₇ = ⁶⁄₃₅</span>
+                        </div>
+                        <p>Na multiplicação, multiplicamos numerador por numerador e denominador por denominador.</p>
+                    </div>
+                    
+                    <div class="example-card">
+                        <h4>Exemplo 3: Aplicação Real</h4>
+                        <div class="math-expression">
+                            <span>Se ³⁄₈ de um terreno foram vendidos, que fração restou?</span>
+                        </div>
+                        <p>Resposta: 1 - ³⁄₈ = ⁸⁄₈ - ³⁄₈ = ⁵⁄₈ do terreno restou.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="interactive-section">
+                <h2>Exercício Interativo</h2>
+                <div class="exercise-container">
+                    <div class="exercise-problem">
+                        <h4>Resolva: ²⁄₅ + ³⁄₁₀ = ?</h4>
+                        <div class="exercise-options">
+                            <button class="option-btn" onclick="checkAnswer('wrong')">³⁄₁₅</button>
+                            <button class="option-btn" onclick="checkAnswer('wrong')">⁵⁄₁₅</button>
+                            <button class="option-btn" onclick="checkAnswer('correct')">⁷⁄₁₀</button>
+                            <button class="option-btn" onclick="checkAnswer('wrong')">⁵⁄₁₀</button>
+                        </div>
+                        <div id="result" class="exercise-result"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="resources-section">
+                <h2>Recursos Complementares</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <h4>Material de Apoio</h4>
+                        <p>Para aprofundar seus conhecimentos sobre frações, recomendamos:</p>
+                        <a href="https://brasilescola.uol.com.br/matematica/fracao.htm" target="_blank" class="external-link">
+                            📚 Brasil Escola - Conceitos e Exercícios de Frações
+                        </a>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <h4>Calculadora de Frações</h4>
+                        <p>Ferramenta online para verificar seus cálculos:</p>
+                        <a href="https://www.calculator.net/fraction-calculator.html" target="_blank" class="external-link">
+                            🧮 Calculadora Online de Frações
+                        </a>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <h4>Vídeo Aulas</h4>
+                        <p>Conteúdo em vídeo para complementar o aprendizado:</p>
+                        <a href="https://www.khanacademy.org/math/arithmetic/fraction-arithmetic" target="_blank" class="external-link">
+                            🎥 Khan Academy - Aritmética com Frações
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Grupo de Desenvolvimento</h4>
+                    <p><strong>Turma:</strong> Estudantes do Ensino Médio - Turma 3°A</p>
+                    <p><strong>Professor Orientador:</strong> Ivonildo de Lima Filho</p>
+                    <p><strong>Disciplina:</strong> Matemática Aplicada</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Referências Bibliográficas</h4>
+                    <ul class="references-list">
+                        <li>IEZZI, Gelson. <em>Fundamentos de Matemática Elementar - Volume 1</em>. São Paulo: Atual, 2020.</li>
+                        <li>DANTE, Luiz Roberto. <em>Matemática: Contexto e Aplicações</em>. São Paulo: Ática, 2019.</li>
+                        <li>PAIVA, Manoel. <em>Matemática Paiva</em>. São Paulo: Moderna, 2021.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Projeto Educacional - Frações no Ensino Médio. Desenvolvido para fins pedagógicos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function checkAnswer(result) {
+            const resultDiv = document.getElementById('result');
+            const buttons = document.querySelectorAll('.option-btn');
+            
+            buttons.forEach(btn => btn.disabled = true);
+            
+            if (result === 'correct') {
+                resultDiv.innerHTML = '<p class="correct">🎉 Correto! ²⁄₅ = ⁴⁄₁₀, então ⁴⁄₁₀ + ³⁄₁₀ = ⁷⁄₁₀</p>';
+                resultDiv.className = 'exercise-result show correct-answer';
+            } else {
+                resultDiv.innerHTML = '<p class="incorrect">❌ Incorreto. Lembre-se de encontrar o denominador comum: ²⁄₅ = ⁴⁄₁₀</p>';
+                resultDiv.className = 'exercise-result show incorrect-answer';
+            }
+            
+            setTimeout(() => {
+                buttons.forEach(btn => btn.disabled = false);
+                resultDiv.className = 'exercise-result';
+            }, 5000);
+        }
+
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
